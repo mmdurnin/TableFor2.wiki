@@ -40,24 +40,40 @@
 
 ## **`favorites`**
 
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| restaurant_id | integer   | not null, indexed, foreign key |
-| user_id       | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `restaurant_id`| integer   | not null, indexed, foreign key |
+| `user_id`      | integer   | not null, indexed, foreign key |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
 
 * index on `[:restaurant_id, :user_id], unique: true`
 
 
 ## **`reservations`**
 
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| restaurant_id | integer   | not null, indexed, foreign key |
-| user_id       | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `restaurant_id`| integer   | not null, indexed, foreign key |
+| `user_id`      | integer   | not null, indexed, foreign key |
+| `starts_at`    | datetime  | not null, indexed              |
+| `num_guests`   | integer   | not null                       |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
 
+
+## **`reviews`**
+
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| `id`            | integer   | not null, primary key          |
+| `restaurant_id` | integer   | not null, indexed, foreign key |
+| `user_id`       | integer   | not null, indexed, foreign key |
+| `rating`        | integer   | not null, indexed              |
+| `body`          | text      | not null                       |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
+
+* index on `[:restaurant_id, :user_id], unique: true`

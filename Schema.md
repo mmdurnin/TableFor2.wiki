@@ -45,3 +45,8 @@
 | id            | integer   | not null, primary key          |
 | restaurant_id | integer   | not null, indexed, foreign key |
 | user_id       | integer   | not null, indexed, foreign key |
+
+* index on `[:restaurant_id, :user_id], unique: true`
+
+## **`reservations`**
+

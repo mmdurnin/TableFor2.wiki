@@ -16,3 +16,18 @@
 | `summary`     | text      | not null              |
 | `city_id`     | integer   | not null, indexed     |
 | `pricing_id`  | integer   | not null, indexed     |
+
+## **`cities`**
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `name`        | string    | not null, indexed     |
+| `state`       | string    | not null, indexed     |
+
+## **`pricings`**
+
+| column name   | data type | details                   |
+|---------------|-----------|---------------------------|
+| `id`          | integer   | not null, primary key     |
+| `name`        | string    | not null, indexed, unique |

@@ -13,15 +13,15 @@
 
 ## **`restaurants`**
 
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `name`        | string    | not null, indexed     |
-| `summary`     | text      | not null              |
-| `city_id`     | integer   | not null, indexed     |
-| `pricing_id`  | integer   | not null, indexed     |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+| column name   | data type | details                            |
+|---------------|-----------|------------------------------------|
+| `id`          | integer   | not null, primary key              |
+| `name`        | string    | not null, indexed                  |
+| `summary`     | text      | not null                           |
+| `city_id`     | integer   | not null, indexed, foreign key     |
+| `pricing_id`  | integer   | not null, indexed, foreign key     |
+| `created_at`  | datetime  | not null                           |
+| `updated_at`  | datetime  | not null                           |
 
 ## **`cities`**
 
@@ -38,5 +38,10 @@
 | `id`          | integer   | not null, primary key     |
 | `name`        | string    | not null, indexed, unique |
 
-## **`pricings`**
+## **`favorites`**
 
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| restaurant_id | integer   | not null, indexed, foreign key |
+| user_id       | integer   | not null, indexed, foreign key |

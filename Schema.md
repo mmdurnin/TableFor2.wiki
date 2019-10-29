@@ -77,3 +77,22 @@
 | `updated_at`    | datetime  | not null                       |
 
 * index on `[:restaurant_id, :user_id], unique: true`
+
+
+## **`cuisine_types`**
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | not null, primary key |
+| `name`      | string    | not null, indexed     |
+
+
+## **`restaurant_cuisines`**
+
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| `id`            | integer   | not null, primary key          |
+| `cuisine_id`    | integer   | not null, indexed, foreign key |
+| `restaurant_id` | integer   | not null, indexed, foreign key |
+
+* index on `[:restaurant_id, :cuisine_id], unique: true`

@@ -15,7 +15,7 @@
 * `POST /api/reservations` - create new reservation, session: user_id, form body: restaurant_id
 ### `Reviews`
 * `GET /api/users/:user_id/reviews` - reviews index, nested under user page
-* 'GET /api/restaurants/:restaurant_id/reviews` - reviews index, nested under restaurant page
+* `GET /api/restaurants/:restaurant_id/reviews` - reviews index, nested under restaurant page
 * `POST /api/restaurants/:restaurant_id/reviews` - create review on restaurant show page
 ### `Cuisine Types`
 * `GET /api/cuisine_types`

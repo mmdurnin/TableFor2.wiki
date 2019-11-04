@@ -13,6 +13,8 @@
 ### `Reservations`
 * `GET /api/users/:user_id/reservations` - reservations index, nested under user
 * `POST /api/reservations` - create new reservation, session: user_id, form body: restaurant_id
+* `PATCH /api/users/:user_id/reservations/:reservation_id` - update reservation, form body: user_id, restaurant_id
+* `DELETE /api/users/:user_id/reservations/:reservation_id` - cancel reservation, form body: user_id, restaurant_id
 ### `Reviews`
 * `GET /api/users/:user_id/reviews` - reviews index, nested under user page
 * `GET /api/restaurants/:restaurant_id/reviews` - reviews index, nested under restaurant page

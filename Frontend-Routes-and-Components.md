@@ -12,18 +12,12 @@ Main components are as follows:
   * `SignUpForm`
   * `SignInForm`
 
-* `"/restaurateur"`
-  * `RestaurateurIndex`
-
-* `"/restaurateur/new`
-  * `NewRestaurateurForm`
-
-* `"/:city/restaurants"`
+* `"/restaurants"`
   * `SearchForm`
   * `FilterSearchForm`
   * `RestaurantsIndex`
 
-* `"/:city/restaurants/:name"`
+* `"/restaurants/:id"`
   * `ReservationForm`
   * `RestaurantDetail`
   * `ReviewsIndex`

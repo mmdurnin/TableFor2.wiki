@@ -28,5 +28,7 @@
 * Logged in users can view their favorited restaurants on user profile page
 
 ## 7. Reservations (1.5 days)
-* Logged in users can  make reservations
+* Logged in users can  create reservations
 * Logged in users can view their reservations on their user profile page
+* Logged in users can update reservations
+* Logged in users can delete reservations

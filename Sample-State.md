@@ -7,26 +7,33 @@
           name: "Cheesecake Factory",
           summary: "Popular San Francisco chain with delicious cheesecakes and generous portions",
           city_id: 1,
-          pricing_id: 2,
-          reviews: [23, 1, 65, 3],
-          cuisine_types: [1, 3, 4],
+          pricing: 3,
+          hours: 'm-f, 12pm-10pm',
+          dress_code: casual,
+          address: "",
+          neighborhood: "Civic Center",
+          phone_number: "415-826-5233",
+          website: "www.maureensEats.com"
+          
         },
         2: {
           id: 2,
           name: "The Italian Homemade Company",
           summary: "Delicious Italian joint. The pasta is actually homemade!",
           city_id: 1,
-          pricing_id: 2,
-          reviews: [4, 87, 90],
-          cuisine_types: [1, 2],
+          pricing: 1,
+          hours: 'm-f, 12pm-10pm',
+          dress_code: casual,
+          address: "",
+          neighborhood: "Noe Valley",
+          phone_number: "415-333-3333",
+          website: "www.madeInItalia.com"
         }
       },
       user: {
         id: 23,
-        username: "i_eat_theWorld",
-        favorite_restaurants: [1, 2],
-        reservations: [3],
-        reviews: [],
+        name: "Maureen",
+        email: "maureen@gmail.com"
       },
       cities: {
         1: {
@@ -40,20 +47,31 @@
             state: "Illinois"
         },
       },
-      pricings: {
-        1: {
+      favorites: {
+          1: {
             id: 1,
-            name: "$",
-        },
-        2: {
-            id: 2,
-            name: "$$",
-        },
-        3: {
-            id: 3,
-            name: "$$$",
-        },
-      }
+            retaurant_id: 35,
+            user_id: 2
+          }
+      },
+      reservations: {
+          5: {
+              id: 5,
+              restaurant_id: 90,
+              user_id: 2,
+              starts_at: 1/2/19, 13:00PST,
+              num_guests: 2
+          }
+      },
+      reviews: {
+          7: {
+              id: 7,
+              restaurant_id: 3,
+              user_id: 4,
+              rating: 2,
+              body: "extra star for the friendly waitress but the food was still cold. Groooose."
+            }
+      },
       cuisine_types: {
           1: {
               id: 1, 
@@ -63,7 +81,14 @@
             id: 2, 
             name: "Sushi",
           },
-        }
+        },
+       restaurant_cuisines: {
+          14: {
+            id: 14,
+            cuisine_id: 1,
+            restaurant_id: 3
+          }
+       },
     },
     ui: {
       loading: true/false

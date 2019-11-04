@@ -17,11 +17,19 @@
 |---------------|-----------|------------------------------------|
 | `id`          | integer   | not null, primary key              |
 | `name`        | string    | not null, indexed                  |
-| `summary`     | text      | not null                           |
+| `summary`     | text      |                                    |
+| `hours`       | string    |                                    |
+| `dress_code`  | string    |                                    |
+| `address`     | string    |                                    |
+| `neighborhood`| string    |                                    |
+| `phone_number`| string    |                                    |
+| `website`     | string    |                                    |
 | `city_id`     | integer   | not null, indexed, foreign key     |
-| `pricing_id`  | integer   | not null, indexed, foreign key     |
+| `pricing`     | integer   | not null, indexed                  |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
+
+* `city_id` references `cities`
 
 ## **`cities`**
 
@@ -30,13 +38,6 @@
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed     |
 | `state`       | string    | not null, indexed     |
-
-## **`pricings`**
-
-| column name   | data type | details                   |
-|---------------|-----------|---------------------------|
-| `id`          | integer   | not null, primary key     |
-| `name`        | string    | not null, indexed, unique |
 
 ## **`favorites`**
 
@@ -48,6 +49,8 @@
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
+* `restaurant_id` references `restaurants`
+* `user_id` references `users`
 * index on `[:restaurant_id, :user_id], unique: true`
 
 
@@ -63,6 +66,8 @@
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
+* `restaurant_id` references `restaurants`
+* `user_id` references `users`
 
 ## **`reviews`**
 
@@ -76,6 +81,8 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
+* `restaurant_id` references `restaurants`
+* `user_id` references `users`
 * index on `[:restaurant_id, :user_id], unique: true`
 
 
@@ -95,4 +102,6 @@
 | `cuisine_id`    | integer   | not null, indexed, foreign key |
 | `restaurant_id` | integer   | not null, indexed, foreign key |
 
+* `restaurant_id` references `restaurants`
+* `cuisine_id` references `cuisines`
 * index on `[:restaurant_id, :cuisine_id], unique: true`

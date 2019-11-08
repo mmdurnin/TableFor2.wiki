@@ -1,5 +1,4 @@
 Welcome to my full stack project!
-
 [Visit TableFor2](http://tablefor2.herokuapp.com/)
 
 # Full Stack Design Documents

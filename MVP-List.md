@@ -1,11 +1,11 @@
 # MVP List
 
-## 1. Hosting on Heroku
-
-## 2. User login & sign up, demo login (2 days)
+## 1. User login & sign up, demo login (2 days)
 * Users can sign up, sign in, and log out
 * Users can access registered-user features with demo login
 * Unless logged in (registered/ demo), certain features are not accessible (making reservations, leaving reviews, favoriting restaurants)
+
+## 2. Hosting on Heroku
 
 ## 3. Restaurants 
 * Restaurant show page

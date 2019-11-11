@@ -13,10 +13,10 @@
 * `GET /api/restaurants/:restaurant_id` - restaurant show page
 ### `Reservations`
 * `POST /api/reservations` - create new reservation, session: user_id, form body: restaurant_id
-* `GET /api/users/:user_id/reservations` - get reservations, session: user_id
-* `GET /api/users/:user_id/reservations/:reservation_id` - get specific reservation, session: user_id
-* `PATCH /api/users/:user_id/reservations/:reservation_id` - update reservation, form body: user_id, restaurant_id
-* `DELETE /api/users/:user_id/reservations/:reservation_id` - cancel reservation, form body: user_id, restaurant_id
+* `GET /api/reservations` - get reservations, session: user_id
+* `GET /api/reservations/:reservation_id` - get specific reservation, session: user_id
+* `PATCH /api/reservations/:reservation_id` - update reservation, form body: user_id, restaurant_id
+* `DELETE /api/reservations/:reservation_id` - cancel reservation, form body: user_id, restaurant_id
 ### `Reviews`
 * `GET /api/restaurants/:restaurant_id/reviews` - reviews index
 * `POST /api/restaurants/:restaurant_id/reviews` - create review on restaurant show page
